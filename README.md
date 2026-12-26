@@ -11,20 +11,20 @@ saved static wallpaper (`delaunay_triangles.jpg`).
 
 ## Usage
 
-Open `index.html` directly in a browser, or load it into WallpaperMachine as
+Open `delaunay-wallpaper.html` directly in a browser, or load it into WallpaperMachine as
 a wallpaper source. No build step, no network access needed at runtime - the
 only dependency ([d3-delaunay](https://github.com/d3/d3-delaunay), ISC
 license) is vendored inline in the file.
 
 To preview a different colour preset without editing the file, append a hash
-with the preset name, e.g. `index.html#Sunset`.
+with the preset name, e.g. `delaunay-wallpaper.html#Sunset`.
 
 ## Presets
 
 Ported 1:1 from the original project's `DisplayPreset` ScriptableObjects:
 `Ocean`, `Aqua`, `White&Black`, `Sunset`, `Sunrise`, `Blank`, `MurkyGreen`,
 `BlackAndGray` (default), `MurkyPurple`. Edit `DEFAULT_PRESET` in
-`index.html` to change the default.
+`delaunay-wallpaper.html` to change the default.
 
 ## Rendering notes
 
