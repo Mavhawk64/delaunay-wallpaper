@@ -1,0 +1,8 @@
+{
+	"file": "delaunay-wallpaper.html",
+	"preview": "preview.jpg",
+	"title": "Delaunay Wallpaper",
+	"description": "A field of wandering points continuously re-triangulated with a Delaunay triangulation, rendered as flat-shaded low-poly facets fading from gray to black.",
+	"type": "web",
+	"visibility": "private"
+}
